@@ -1,0 +1,114 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephen Jones Roofing | Cape Town Roof Repairs & Waterproofing</title>
+  <meta name="description" content="Roof repairs, waterproofing, re-roofing and gutter services in Cape Town. Get a fast, transparent quote from experienced roofing specialists." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#">Stephen Jones Roofing</a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-sm" href="tel:+27217612617">Call Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Cape Town Roofing & Waterproofing Specialists</p>
+          <h1>Fast, durable roof fixes without the stress.</h1>
+          <p class="lead">From leak repairs to full re-roofing, we inspect, quote, and deliver quality work with clear communication and dependable timelines.</p>
+          <div class="cta-row">
+            <a class="btn" href="#contact">Get a Quote in 2 Hours</a>
+            <a class="btn btn-ghost" href="mailto:info@stephenjones.co.za">Email Us</a>
+          </div>
+          <ul class="trust-inline">
+            <li>Established in 1962</li>
+            <li>Cape Town + 150km radius</li>
+            <li>Experienced installation teams</li>
+          </ul>
+        </div>
+        <aside class="quote-card">
+          <h2>Quick Quote</h2>
+          <form id="quoteForm">
+            <label>Name<input required name="name" type="text" placeholder="Your name" /></label>
+            <label>Phone<input required name="phone" type="tel" placeholder="Your number" /></label>
+            <label>Service
+              <select required name="service">
+                <option value="">Select service</option>
+                <option>Roof Repairs</option>
+                <option>Waterproofing</option>
+                <option>Re-roofing</option>
+                <option>Gutters & Fascias</option>
+                <option>Roof Inspection</option>
+              </select>
+            </label>
+            <label>Message<textarea name="message" rows="3" placeholder="Tell us what's happening"></textarea></label>
+            <button class="btn btn-block" type="submit">Request Quote</button>
+            <p id="formMessage" class="form-msg" aria-live="polite"></p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="cards">
+          <article><h3>Roof Repairs</h3><p>Leak tracing, storm damage fixes, cracked tile and sheeting repairs.</p></article>
+          <article><h3>Waterproofing</h3><p>Targeted sealing and membrane systems to stop recurring moisture issues.</p></article>
+          <article><h3>Re-roofing</h3><p>Upgrade aging roofs with modern systems built for long-term durability.</p></article>
+          <article><h3>Gutters & Fascias</h3><p>Installations and repairs to keep drainage clean and structures protected.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section alt">
+      <div class="container">
+        <h2>Simple 3-Step Process</h2>
+        <div class="steps">
+          <div><span>1</span><h3>Inspect</h3><p>We assess roof condition and identify root causes, not just symptoms.</p></div>
+          <div><span>2</span><h3>Quote</h3><p>You receive a clear scope, material plan, and timeline.</p></div>
+          <div><span>3</span><h3>Fix</h3><p>Our team completes the work cleanly, safely, and on schedule.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p><strong>Phone:</strong> <a href="tel:+27217612617">021 761 2617</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@stephenjones.co.za">info@stephenjones.co.za</a></p>
+          <p><strong>Address:</strong> 5 Church Street, Wetton, Cape Town, 7780</p>
+        </div>
+        <div class="contact-note">
+          <h3>Need urgent help?</h3>
+          <p>Call now and describe the issue. We’ll guide immediate next steps and schedule the fastest available inspection slot.</p>
+          <a class="btn" href="tel:+27217612617">Speak to a Roofing Specialist</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Stephen Jones Roofing. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
